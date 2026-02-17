@@ -1,0 +1,117 @@
+@font-face{font-family:'Franklin-Gothic-Demi-Cond-Regular'; src:url(../fuentes/Franklin-Gothic-Demi-Cond-Regular.ttf);}
+
+.banner{z-index:10;}
+.franja-bajo-banner{background:#E64C3B; height:2em; width:100%;}
+
+section.Carpas{font-family:Arial, Helvetica, sans-serif; line-height:1.7em; text-align:center; width:100%;}
+section.Carpas p{color:#666;}
+.contenedor-para-descripcion-e-imagen{width:100%;}
+.parrafo-centrado{margin:auto; text-align:center; width:90%;}
+
+.contenedor-alquiler-de-carpas{display:inline-block; padding-left:7%; padding-top:2%; text-align:center; width:48%;}
+.contenedor-alquiler-de-carpas:hover {color:#ffc400; transition: all 500ms ease-in-out;}
+
+.titulo-alquiler-y-venta-carpas{font-family:'Franklin-Gothic-Demi-Cond-Regular'; margin:auto; text-align:center; width:100%;}
+.titulo-alquiler-y-venta-carpas h1{font-size:2.5em;}
+p.subtitulo2{color:#E64C3B; font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:1.1em;}
+.resumen-alquiler-de-carpas a{color:#E64C3B;}
+.resumen-alquiler-de-carpas{color:#666; text-align: left; width:100%;}
+.conten-imagen-pagoda{display:inline-block; padding-top:2%; vertical-align:top; width:48%;}
+.conten-imagen-pagoda img{}
+
+.btn-leer-mas{background:#dc3c4b; color:#FFF; margin-top:8%; padding:1em; width:45%;}
+.btn-leer-mas a{color:#fff; text-decoration:none;}
+.btn-leer-mas:hover{background:#333; transition: all 500ms ease-in-out 0s}
+
+.contenedor-videos{margin:auto; background:#f2f2f2; text-align:center; width:100%;}
+.contenedor-videos-interno{margin:auto; padding-top:4%; padding-bottom:4%; text-align:center; width:92%;}
+.contenedor-videos-interno p{color:#dc3c4b; font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:1.5em;}
+.contenedor-videos img{width:94%;}
+.videos-carpas{display:inline-block; padding:1%; vertical-align:top; width:33%;}
+.contenedor-cover-carpas{
+ background: url(../imagenes/carpas-en-venta.webp) no-repeat;
+  margin-top:1%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:28em; width:100%;
+	
+   
+}
+.contenedor-cover-carpas p{color:#FFF!important;}
+.contenedor-fondo-texto-carpas-cover{margin-top:2%; margin-left: 8%; position:absolute; padding: 2% 0 3% 0; text-align:left; width:80%;}
+.contenedor-fondo-texto-carpas-cover p{color:#FFF; width: 35%; margin-top: 29px; }
+.titulo-carpas-cover{color:#fff;font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:3.5em;}
+.btn-leer-mas-carpas-cover{color:#FFF; background:#dc3c4b;  margin-top:3%; padding:1em; width:20%;}
+.btn-leer-mas-carpas-cover a{color:#fff; text-decoration:none;}
+.btn-leer-mas-carpas-cover:hover{background:#333; transition: all 500ms ease-in-out;}
+
+.contenedor-tipos-de-carpas{margin:auto; margin-top:2%; padding:3%; width:100%;}
+figure.tipos-de-carpas-imagen{background:#f7f8f8; display:inline-block; margin:1%; margin-bottom:2%; /*padding:2%;*/ vertical-align:top; width:22%;}
+figure.tipos-de-carpas-imagen img{width:100%;}
+figcaption.tipos-de-carpas-texto{padding-bottom:8%;}
+figcaption.tipos-de-carpas-texto p{color:#666; padding:3%;}
+.titulo-tipo-de-carpas{color:#dc3c4b; font-family:'Franklin-Gothic-Demi-Cond-Regular';}
+.titulo-tipo-de-carpas h2{font-size:1.5em; margin-top:5%;}
+.btn-leerMas-Tipos{color:#FFF; background:#dc3c4b; margin:auto; margin-top:3%; padding:0.3em; width:55%;}
+.btn-leerMas-Tipos a{color:#FFF; text-decoration:none;}
+.btn-leerMas-Tipos:hover{background:#333; transition: all 500ms ease-in-out;}
+
+.contenedor-reebok-budweiser-corona{background:#333; width:100%;}
+figure.carpas-reebok-budweiser-corona{display:inline-block; margin:0; padding:1%; padding-top:2%; vertical-align:top; width:32.8%;}
+figure.carpas-reebok-budweiser-corona img{width:100%;}
+figcaption.texto-carpa-con-logo{color:#FFFFFF; font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:1.5em;}
+figcaption.texto-carpa-con-logo p{border-top: solid 0.1em; margin:0; margin-top:3%;}
+
+.btn-leer-mas-videos{background: #dc3c4b; color:#FFF; margin-top:8%;  padding:1em; width:24%; margin:auto; margin-top:3%;}
+.btn-leer-mas-videos a{color:#fff; text-decoration:none;}
+.btn-leer-mas-videos:hover{background:#333; transition: all 500ms ease-in-out 0s}
+.mapa-del-sitio{margin-top:0;}
+
+@media(min-width:1440px)
+{
+	.contenedor-tipos-de-carpas{width:100%;}
+	.contenedor-para-descripcion-e-imagen{margin:auto; width:100%;}
+		
+}
+@media(max-width:1200px)
+{
+	.conten-imagen-pagoda img{width: 100%; padding: 30px;}
+	.contenedor-cover-carpas{height: 23em;}
+	.contenedor-fondo-texto-carpas-cover p{width: 42%;}
+}
+@media(max-width:800px)
+{
+	.parrafo-centrado{text-align:justify;}
+	.contenedor-alquiler-de-carpas{padding:5%; width:100%;}
+	.resumen-alquiler-de-carpas{text-align:justify;}
+	.conten-imagen-pagoda{width:90%;}
+	figure.tipos-de-carpas-imagen{width:30%;}
+	.contenedor-fondo-texto-carpas-cover{margin-top:3%;}
+	.videos-carpas{width:32.8%;}
+	.contenedor-cover-carpas{height: 17em;}
+	.contenedor-fondo-texto-carpas-cover p{width: 52%;}
+	
+	
+}
+@media(max-width:640px)
+{
+	figure.tipos-de-carpas-imagen{width:46%;}
+	.btn-leer-mas-carpas-cover{width:40%;}
+	.contenedor-fondo-texto-carpas-cover p{margin-top:5%;}
+	figure.carpas-reebok-budweiser-corona{width:100%;}
+	.videos-carpas{width:100%;}
+	.contenedor-fondo-texto-carpas-cover p{width: 90%;}
+}
+@media(max-width:480px)
+{
+	figure.tipos-de-carpas-imagen{width:97%;}
+	.btn-leer-mas-carpas-cover{width:60%;}
+
+	.disenamos-su-carpa-video{width:100%;}
+	.carpa-estrella-video{width:100%;}
+	.contenedor-fondo-texto-carpas-cover{margin-top: 3%;}
+	.contenedor-cover-carpas{height: 16em;}
+}
+

@@ -1,0 +1,429 @@
+.contenedor2{margin:auto;}
+.logo{width:70%;}
+
+#activado{color:#E64C3B;}
+@font-face{font-family:'Franklin-Gothic-Demi-Cond-Regular'; src:url(../fuentes/Franklin-Gothic-Demi-Cond-Regular.ttf);}
+
+.linea-superior{background:#ffc400; font-weight:bold; font-size:1.5em; padding-top:0.5em; padding-bottom:0.5em; padding-right:5%; text-align:right; width:100%;}
+
+.borde{background-image:url(../imagenes/borde.png); height:2.18em; margin-top:-2%;}	
+
+#colorBtnProductos{color:#dc3c4b;}
+.banner{margin-top:-2%;}
+.banner img{  -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover; width:100%;}
+.banner2{margin-top:-2%; width:100%;}
+.banner2 img{width:100%;}
+
+span.blanco{color:#FFF;}
+span.negro{color:#000;}
+span.rojo{color:#dc3c4b;}
+span.verde{color:#9DDD3E;}
+span.verde-y-fuente{color:#9DDD3E; font-family:'MilasianCircaMediumPERSONAL'; font-size:1.5em;}
+span.verde-y-fuente3{color:#9DDD3E; font-family:'MilasianCircaMediumPERSONAL'; font-size:2em;}
+span.naranja{color:#E64C3B; font-size:1.5em;}
+
+.centrado{text-align:center;}
+.mapa-del-sitio{background:#333; margin-top:3%; text-align:center; padding-bottom:5em; width:100%;}
+.mapa-del-sitio a{color:#fff;}
+
+.recomendados{display:inline-block; vertical-align:top; width:50%;}
+
+
+.marca-logo-inferior{border-bottom: solid 1px #666; margin:auto; padding-bottom:0.5em; padding-top:1em; text-align:left; width:95%;}
+.columnas{display:inline-block; font-family:'FranklinGothicDemiCondRegular'; padding-left:1em; padding-top:0; vertical-align:top; width:24%;}
+.columnas li{list-style:none; margin-top:0.6em; padding:0.2em;  text-align:left;}
+.columnaborde{border-bottom:solid #C30;}
+.produc:before{content:url(../imagenes/productos-.png);}
+.columnas li{border-bottom:solid 0.1em #666; padding:0.5em;}
+
+.tel-footer:before{content:url(../imagenes/telefono-conservas-.png); padding-right:10px;}
+.ubicaion-footer:before{content:url(../imagenes/empresa-de-conservas-.png); padding-right:10px;}
+.movil-footer:before{content:url(../imagenes/movil-conservas-.png); padding-right:10px;}
+.email-footer:before{content:url(../imagenes/emai-conservas-.png); padding-right:10px;}
+
+.hangar:before{content:url(../imagenes/hangares-para-maquinas.jpg); padding-right:10px;}
+.carpas-gigantes-para-eventos:before{content:url(../imagenes/carpas-gigantes-para-eventos.jpg); padding-right:10px;}
+.carpas-obras:before{content:url(../imagenes/carpas-construccion.jpg); padding-right:10px;}
+
+.contenedor2-footer{margin:auto; width:90%;}
+.mapa-footer{}
+.columnas ul{padding-left:0;}
+.columnas img {width:100%;}
+.titulo-coluna{border-bottom:2px solid #e1e1e1; color:#FFF; font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:1.8em; padding:1em 1em 0em 0em; text-align:left;}
+footer{background: #f7f7f7;  border-top: 1px solid #e1e1e1; height:5em;}   
+.texto-copiright{background:#dc3c4b; color:#fff; display:inline-block; padding:1em; text-align:center; width:100%;}
+.desarrollado-por-optisystem{text-align:center; padding: 0% 1% 0% 1%; width:100%;}
+.desarrollado-por-optisystem a{color:#262626; text-decoration: underline;}
+.desarrollado-por-optisystem a:hover{color:#dc3c4b; text-decoration: underline;}
+a.desOpt{text-decoration: none;}
+a.desOpt:hover{text-decoration: none; color: #000; cursor: auto; }
+.desarrollado-por-optisystem p{margin: 0.2%;}
+.desarrollado-por-optisystem img{margin: 0%;}
+.copyright{background:#dc3c4b; width:100%;}
+
+.contenedor-reebok-budweiser{text-align:center; width:100%;}
+
+.carpas-de-calidad:before{content:url(../imagenes/carpa-de-calidad.png);}
+
+.contenedor-gracias{margin-top: 5%; text-align: center; width:100%;}
+.imagen-gracias{margin: auto; width:100%}
+.texto-gracias{font-family: Cambria, Hoefler Text, Liberation Serif, Times, Times New Roman, serif; font-size: 2em; margin: auto; margin-top: 2%; width:100%}
+
+/*******************************************************INICIO CARPAS PLEGABLES**************************/
+section.carpasPlegables{margin:auto; text-align:center; width:100%;}
+.titulo-carpasPlegables{background:#dc3c4b; width:100%;}
+.titulo-carpasPlegables h1{color:#FFF; font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:2.5em; margin:0; padding:0.3em;}
+.primerParrafoPlegables{font-size: 1.2em; margin:auto; text-align:left; width:93%;}
+.contenedor-imagen-y-texto-carpasPlegables{display:inline-block; vertical-align:top; width:19%;}
+.contenedor-grupos-de-carpasPlegables{margin-bottom:3%; margin-top:1%; width:100%;}
+figure.imagen-carpasPlegables{margin:6%;}
+figure.imagen-carpasPlegables img{width:100%;}
+.conten-ver-productos-de-este-tipo{border-bottom:solid 0.3em #dc3c4b; font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:1.5em;  margin:auto; margin-top:3%; text-align:left; width:94%;}
+/************************************************************FIN CARPAS PLEGABLES***************/
+
+/*******************************************************INICIO MEMBRANAS ARQUITECTONICAS**************************/
+section.membranas-arquitectonicas{background: #f2f2f2; margin:auto; text-align:center; width:100%;}
+.contenedor-imagenes-de-membranas{margin: auto; text-align: center; width: 91%;}
+article.texto-membranas-arquitectonicas{margin: auto; width:91%;}
+article.texto-membranas-arquitectonicas p{font-size: 1.2em; line-height: 1.7em; text-align:left; text-align: justify;}
+.titulo-membranas-arquitectonicas{font-size: 1.5em; font-family:'Franklin-Gothic-Demi-Cond-Regular'; padding-top: 2%;}
+.titulo-membranas-arquitectonicas h1{margin-top:0%;}
+.imagen-de-cada-membrana{border:solid #fff 1em; display:inline-block; margin: 1%; vertical-align:top; width:31%;}
+.imagen-de-cada-membrana img{width:100%;}
+.subtituloCaracteristicasMembranas{font-family:'Franklin-Gothic-Demi-Cond-Regular'; text-align: left; width:100%;}
+
+.contenedor-cover-membranas{
+ background: url(../imagenes/lonas-tensadas.jpg) no-repeat fixed center;
+  margin-top:1%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:30em; width:100%;
+   
+}
+.contenedor-cover-membranas p{color:#FFF!important; font-size: 1.2em; line-height: 1.7em;}
+.contenedor-fondo-texto-membranas-cover{background-color: rgba(0, 0, 0, 0.2); margin-top:6%; position:absolute; padding: 2% 0 3% 0; text-align:center; width:100%;}
+.contenedor-fondo-texto-membranas-cover p{color:#FFF; margin:auto; margin-top:1%; width:80%;}
+.titulo-membranas-cover{color:#fff;font-family:'Franklin-Gothic-Demi-Cond-Regular'; font-size:3.5em;}
+.titulo-membranas-cover h2{margin: 0;}
+.videos-carpasMembrana{display:inline-block; padding:1%; vertical-align:top; width:50%;}
+ 
+/*******************************************************FIN MEMBRANAS ARQUITECTONICAS**************************/
+
+/****************************************************** INICIO CARPAS ESTRELLA ARAÑA *************************/
+.carpasESTRELLA{margin:auto; font-size:16px; text-align:center; width:100%;}
+.carpasESTRELLA p{line-height: 1.7EM; font-size: 1.1em;margin:auto; margin-bottom:3%; text-align: left; width:84%;}
+.titulo-carpasESTRELLA{font-family:"Franklin-Gothic-Demi-Cond-Regular"; font-size:1.5em; margin:auto; text-align:center; width:90%;}
+
+.caracteristicas-carpas-estrella-arana{background: #f3f3f3; padding-bottom: 3%; text-align:justify; width:100%;}
+.caracteristicas-carpas-estrella-arana p{text-align: center;}
+.subtitulo-carpas-estrella-arana{ font-family:"Franklin-Gothic-Demi-Cond-Regular"; font-size:1.1em; margin:auto; margin-bottom:2%; padding-top:2%; text-align:center; width:93%;}
+.subtitulo-carpas-estrella-arana h2{margin-bottom:0;}
+.contenedor-cuatro-recuadros{margin:auto; text-align: center; width:80%;}
+.cadaRecuadroCaracteristica{box-shadow: 0 5px 10px rgba(0, 0, 0, 0.07); background: #fff; border-radius: 10px; display:inline-block; margin: 2%; padding:2%; vertical-align:top; width:40%;}
+.tituloCaracteristicaEstrella{color: #dc3c4b; font-family: "Franklin-Gothic-Demi-Cond-Regular"; font-size: 1.4em; margin: auto; margin-bottom: 2%; text-align: left; width: 84%;}
+.textoCaracteristicaArana{font-size: 1.3em; line-height: 1.7em;}
+.icono-derechaCarpaEstrella{text-align: right; width:100%;}
+.icono-derechaCarpaEstrella img{width: 15%;}
+.tituloCaracteristicaEstrella h3{margin:0;}
+
+.imagenes-ocho-arana{display:inline-block; padding: 0.6%; border: solid 0.6em #C8C8C8; margin:0.5em; vertical-align:top; width:23%;}
+.imagenes-ocho-arana img{padding:0; margin:0; width:100%; max-width:100%;}
+
+.conten-ocho-imagenes-grandes-carpas-estrellaArana{margin-top:2%; width:100%;}
+
+.contenedor-cover-carpas-estrella-arana{
+ background: url(../imagenes/carpas-tipo-estrella-o-arana.jpg) no-repeat fixed center;
+  margin-top:3%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:30em; width:100%;
+}
+article.carpasArana{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+article.carpasArana h2{font-size:2.5em; line-height: 1em; width:100%;}
+
+.contenedor-cover2-carpas-estrella-arana{ 
+ background: url(../imagenes/../imagenes/carpas-tipo-estrella.jpg) no-repeat fixed center;
+  margin-top:3%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:30em; width:100%;
+}
+article.carpasEstrella-arana{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:2%; margin-left: 67%; padding-bottom: 2%; position:absolute; width:28%}
+article.carpasEstrella-arana h2{font-size:2em; line-height: 1.2em; width:100%;}
+.contenedor-tiraCuatroImg{display: flex; width:100%;}
+.conteCadaImgDeTiraCuatro{}
+.conteCadaImgDeTiraCuatro img{width: 100%}
+
+.Como-armar-carpa-estrella{margin: auto; margin-top: 2%; text-align: justify; width:100%;}
+.Como-armar-carpa-estrella p{text-align: justify;}
+
+.materiales-carpa-estrella{margin: auto; margin-top: 2%; text-align: justify; width:100%;}
+.materiales-carpa-estrella p{text-align: justify;}
+.textDistribucion{margin: auto;}
+.distribucion{display: grid; grid-template-columns: repeat(3,1fr); padding: 50px;}
+.textDistribucion p{margin-bottom: 0px!important;}
+.cadaDistribucion{}
+
+/*******************************************************FIN CARPAS ESTRELLA ARAÑA ****************************/
+
+/*******************************************************INICIO CARPAS PABELLON ****************************/
+.contenedor-cover-carpas-pabellon{
+ background: url(../imagenes/carpa-pabellon.jpg) no-repeat fixed center;
+  margin-top:3%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:30em; width:100%;
+}
+article.carpasPabellon{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+article.carpasPabellon h2{font-size:2.5em; line-height: 1em; width:100%;}
+
+.contenedor-cover-medidas-carpas-pabellon{margin-top: 3%; width:100%;}
+.contenedor-cover-medidas-carpas-pabellon img{width:100%;}
+article.carpasPabellon{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+article.carpasPabellon h2{font-size:2.5em; line-height: 1em; width:100%;}
+/*******************************************************FIN CARPAS PABELLON ****************************/
+
+/*******************************************************INICIO CARPAS INDUSTRIALES ****************************/
+.contenedor-cover-carpas-industriales{
+  background: url(../imagenes/carpas-industriales-colombia.webp) no-repeat fixed center;
+   margin-top:3%;
+     -webkit-background-size: cover;
+     -moz-background-size: cover;
+     -o-background-size: cover;
+     background-size: cover;
+     height:30em; width:100%;
+ }
+ article.carpasPabellon{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+ article.carpasPabellon h2{font-size:2.5em; line-height: 1em; width:100%;}
+ 
+ .contenedor-cover-medidas-carpas-pabellon{margin-top: 3%; width:100%;}
+ .contenedor-cover-medidas-carpas-pabellon img{width:100%;}
+ article.carpasPabellon{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+ article.carpasPabellon h2{font-size:2.5em; line-height: 1em; width:100%;}
+ /*******************************************************FIN CARPAS INDUSTRIALES ****************************/
+
+/******************************************************* INICIO CARPAS PARA COLEGIO Y UNIVERSIDADES ****************************/
+
+.contenedor-cover-carpas-universidades-colegios{
+  background: url(../imagenes/carpas-para-universidades.webp) no-repeat fixed center;
+   margin-top:3%;
+     -webkit-background-size: cover;
+     -moz-background-size: cover;
+     -o-background-size: cover;
+     background-size: cover;
+     height:30em; width:100%;
+ }
+ article.universidades-colegios{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+ article.universidades-colegios h2{font-size:2.5em; line-height: 1em; width:100%;}
+ 
+ article.carpas-universidades-colegios{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+ article.carpas-universidades-colegios h2{font-size:2.5em; line-height: 1em; width:100%;}
+
+ .sectoresParaCarpas{margin: auto; padding: 3%; padding-bottom: 1%; ; width: 90%;}
+            .tftable tr{background-color: #fff!important;}
+            .tftable {font-size:12px;color:#333333;width:100%;border-width: 1px;border-color: #729ea5;border-collapse: collapse;}
+            .tftable th {font-size:14px;background-color:#dc3c4b;border-width: 1px; color: #fff; padding: 8px;border-style: solid;border-color: #729ea5;text-align:center;}
+            .tftable tr {background-color:#d4e3e5;}
+            .tftable td {font-size:15px;border-width: 1px;padding: 8px;border-style: solid;border-color: #729ea5;}
+            
+			.conten-ocho-imagenes-grandes-carpas-aluminio{margin-top:2%; padding-bottom: 4%; text-align: center; width:100%;}
+
+ /******************************************************* INICIO CARPAS PARA COLEGIO Y UNIVERSIDADES ****************************/
+
+/****************************************************** INICIO CARPAS PABELLON *************************/
+.carpasESTRELLA{margin:auto; font-size:16px; text-align:center; width:100%;}
+.carpasESTRELLA p{line-height: 1.7EM; font-size: 1.1em;margin:auto; margin-bottom:3%; text-align: left; width:84%;}
+.titulo-carpasESTRELLA{font-family:"Franklin-Gothic-Demi-Cond-Regular"; font-size:1.5em; margin:auto; text-align:center; width:90%;}
+.tituVentajas{color: #dc3c4b; font-family: "Franklin-Gothic-Demi-Cond-Regular"; text-align: left; font-size: 1.6em; width: 84%;  margin: auto; padding-bottom:1%;}
+.descrVentajas{ width:100%;}
+.descrVentajas p{text-align: justify;}
+.caracteristicas-carpas-estrella-arana{background: #f3f3f3; padding-bottom: 3%; text-align:justify; width:100%;}
+.caracteristicas-carpas-estrella-arana p{text-align: center;}
+.subtitulo-carpas-estrella-arana{ font-family:"Franklin-Gothic-Demi-Cond-Regular"; font-size:1.1em; margin:auto; margin-bottom:2%; padding-top:2%; text-align:center; width:93%;}
+.subtitulo-carpas-estrella-arana h2{margin-bottom:0;}
+.contenedor-cuatro-recuadros{margin:auto; text-align: center; width:80%;}
+.contenedor-cuatro-recuadros-colegios{margin:auto; text-align: center; width:91%;}
+.cadaRecuadroCaracteristica{box-shadow: 0 5px 10px rgba(0, 0, 0, 0.07); background: #fff; border-radius: 10px; display:inline-block; margin: 2%; padding:2%; vertical-align:top; width:40%;}
+.tituloCaracteristicaEstrella{color: #dc3c4b; font-family: "Franklin-Gothic-Demi-Cond-Regular"; font-size: 1.4em; margin: auto; margin-bottom: 2%; text-align: left; width: 84%;}
+.textoCaracteristicaArana{font-size: 1.3em; line-height: 1.7em;}
+.icono-derechaCarpaEstrella{text-align: right; width:100%;}
+.icono-derechaCarpaEstrella img{width: 15%;}
+.tituloCaracteristicaEstrella h3{margin:0;}
+
+.imagenes-ocho-arana{display:inline-block; padding: 0.6%; border: solid 0.6em #C8C8C8; margin:0.5em; vertical-align:top; width:23%;}
+.imagenes-ocho-arana img{padding:0; margin:0; width:100%; max-width:100%;}
+
+.conten-ocho-imagenes-grandes-carpas-estrellaArana{margin-top:2%; width:100%;}
+
+.contenedor-cover-carpas-estrella-arana{
+ background: url(../imagenes/carpas-tipo-estrella-o-arana.jpg) no-repeat fixed center;
+  margin-top:3%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:30em; width:100%;
+}
+article.carpasArana{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:4%; padding-bottom: 2%; position:absolute; width:36%;}
+article.carpasArana h2{font-size:2.5em; line-height: 1em; width:100%;}
+
+.contenedor-cover2-carpas-estrella-arana{ 
+ background: url(../imagenes/../imagenes/carpas-tipo-estrella.jpg) no-repeat fixed center;
+  margin-top:3%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:30em; width:100%;
+}
+article.carpasEstrella-arana{background: rgba(165, 0, 0, 0.7); color:#FFF; line-height:1.7em; margin-top:2%; margin-left: 67%; padding-bottom: 2%; position:absolute; width:28%}
+article.carpasEstrella-arana h2{font-size:2em; line-height: 1.2em; width:100%;}
+.contenedor-tiraCuatroImg{display: flex; width:100%;}
+.conteCadaImgDeTiraCuatro{}
+.conteCadaImgDeTiraCuatro img{width: 100%}
+
+.Como-armar-carpa-estrella{margin: auto; margin-top: 2%; text-align: justify; width:100%;}
+.Como-armar-carpa-estrella p{text-align: justify;}
+
+.materiales-carpa-estrella{margin: auto; margin-top: 2%; text-align: justify; width:100%;}
+.materiales-carpa-estrella p{text-align: justify;}
+
+.contenEspecifiLona{margin-top:2%; width:100%;}
+.contDescr{display: inline-block; padding-right: 5%; vertical-align: top; width:38%;}
+.tituDescr{color: #dc3c4b; font-family: "Franklin-Gothic-Demi-Cond-Regular"; text-align: left; margin-bottom: 4%; margin-top: 5%; font-size: 1.6em;}
+.contTabla{display: inline-block; vertical-align: top; width:50%;}
+.contTabla td{padding: 2px;}
+.contTabla th{padding: 2px;}
+.contTabla th{background-color:#dc3c4b;}
+.contTabla{overflow-x: scroll;}
+.contDescr li{font-size: 1.1em; line-height: 1.7em; text-align: left; list-style: disc;}
+
+.tituCantSillas{border-bottom: solid; font-size:2em; font-family: "Franklin-Gothic-Demi-Cond-Regular"; margin: auto; margin-top: 3%; margin-bottom: 1%; text-align: left; width:84%;}
+.contDesEspaioSillas{width:100%;}
+.imgEsquemaSillas{margin: auto; width:80%;}
+.imgEsquemaSillas img{margin: auto; width:80%;}
+/*******************************************************FIN CARPAS PABELLON ****************************/
+
+
+/*******************************************************INICIO 404**************************/
+section.pagina404{margin:auto; width:100%;}
+section.pagina404 p{font-size: 1.3em; text-align:center;}
+.titulo-pagina404{background:#dc3c4b; font-size: 1.5em; padding: 2%; text-align:center; width:100%;}
+/*******************************************************FIN 404**************************/
+
+@media(min-width:1366px)
+{
+	 .contenedor2{margin:auto; width:95%;}	
+	.borde{margin-top:-1%;}
+	.contenedor2-footer{margin:auto; width:87%;}	
+	
+}
+@media(max-width:1320px)
+{
+  .distribucion img{width:100%;}
+}
+@media(max-width:1280px)
+{
+	.contenedor2{width:100%;}
+}
+@media(max-width:1300px)
+{
+	.nav>li>a{padding:10px; padding-top:16px; font-size:13px;}
+}
+@media(max-width:1160px)
+{
+	.nav>li>a{padding:10px; padding-top:16px; font-size:12px;}
+}
+@media(max-width:1110px)
+{
+	.nav>li>a{padding:9px; padding-top:16px; font-size:11px;}
+}
+@media(max-width:1000px)
+{
+	.imagenes-ocho-arana{width:46%;}
+	.contenedor-cuatro-recuadros{width:100%;}
+	article.carpasEstrella-arana{margin-left: 55%; width:45%;}
+	.carpas-de-calidad {margin-bottom: 1.5%;}
+  
+}
+@media(max-width:1051px)
+{
+	.nav>li>a{padding:19px 6px; font-size:11px;}
+  
+   
+}
+@media(max-width:1051px)
+{
+	.logo{width:100%;}
+}
+
+@media(max-width:900px)
+{
+	.columnas{width:41%;}
+	
+}
+@media(max-width:800px)
+{
+	.imagen-de-cada-membrana{width:47%;}
+	article.texto-membranas-arquitectonicas{width:92%;}
+	.contenedor-imagenes-de-membranas{margin:auto; width:92%;}
+	.contDescr{margin: auto; width:80%;}
+	.contTabla{width: 80%; margin-bottom: 3%; margin-top: 5%;}
+	.imgEsquemaSillas img{width: 100%;}
+	.tituCantSillas{margin-top: 9%;}
+  .distribucion{grid-template-columns: 1fr;}
+  .distribucion img{ width: 70%;}
+  .videoColegiosyUnive iframe{height: 300px;}
+}
+@media(max-width:807px)
+{
+	.nav>li>a{padding:0; padding-left:6px;}
+	article.carpasPabellon h2{font-size: 1.5em;}
+}
+@media(max-width:650px)
+{
+	.titulo-membranas-cover h2{font-size: 1em;}
+	.videos-carpasMembrana{width:91%;}
+}
+@media(max-width:640px)
+{
+	 .columnas{width:70%;}
+	.imagen-de-cada-membrana{width:97%;}
+	.imagenes-ocho-arana{width:95%;}
+	article.carpasArana{width:55%;}
+	.cadaRecuadroCaracteristica{width:92%;}
+	article.carpasEstrella-arana h2 {font-size: 1.5em;}
+	.videoColegiosyUnive iframe{width: 90%;}
+}
+@media(max-width:480px)
+{
+	.columnas{width:100%;}
+	.columnas img {width:97%;}
+	.titulo-membranas-cover h2{font-size: 0.7em;}
+  .cadaDistribucion { padding-bottom: 45px;}
+  .distribucion img{ width: 100%;}
+}
+@media(max-width:350px)
+{
+	.contenedor-cover-membranas{
+ background: url(../imagenes/lonas-tensadas.jpg) no-repeat fixed center;
+  margin-top:1%;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height:34em; width:100%;
+   
+}
+}
